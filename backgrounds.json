@@ -1,0 +1,81 @@
+{
+  "default_background_id": "Haeundae",
+  "preview_filename": "preview.jpg",
+  "backgrounds": [
+    {
+      "id": "Haeundae",
+      "folder_name": "Haeundae",
+      "title_ko": "부산 해운대 해수욕장 백사장",
+      "title_en": "Busan Haeundae Beach Sand",
+      "enabled": true,
+      "folder": "backgrounds/Haeundae",
+      "workflow_patch": "workflows/patches/Haeundae.json",
+      "assets": {
+        "back": "backgrounds/Haeundae/source/back.png",
+        "front": "backgrounds/Haeundae/source/front.png",
+        "mask": "backgrounds/Haeundae/source/mask.png",
+        "preview": "backgrounds/Haeundae/preview/preview.jpg"
+      }
+    },
+    {
+      "id": "Gamcheon",
+      "folder_name": "Gamcheon",
+      "title_ko": "부산 감천문화마을",
+      "title_en": "Busan Gamcheon Culture Village",
+      "enabled": true,
+      "folder": "backgrounds/Gamcheon",
+      "workflow_patch": "workflows/patches/Gamcheon.json",
+      "assets": {
+        "back": "backgrounds/Gamcheon/source/back.png",
+        "front": "backgrounds/Gamcheon/source/front.png",
+        "mask": "backgrounds/Gamcheon/source/mask.png",
+        "preview": "backgrounds/Gamcheon/preview/preview.jpg"
+      }
+    },
+    {
+      "id": "Sacheon",
+      "folder_name": "Sacheon",
+      "title_ko": "사천 바다케이블카",
+      "title_en": "Sacheon Sea Cable Car",
+      "enabled": true,
+      "folder": "backgrounds/Sacheon",
+      "workflow_patch": "workflows/patches/Sacheon.json",
+      "assets": {
+        "back": "backgrounds/Sacheon/source/back.png",
+        "front": "backgrounds/Sacheon/source/front.png",
+        "mask": "backgrounds/Sacheon/source/mask.png",
+        "preview": "backgrounds/Sacheon/preview/preview.jpg"
+      }
+    },
+    {
+      "id": "Yeojwacheon",
+      "folder_name": "Yeojwacheon",
+      "title_ko": "진해 여좌천 벚꽃길",
+      "title_en": "Jinhae Yeojwacheon Cherry Blossom Road",
+      "enabled": true,
+      "folder": "backgrounds/Yeojwacheon",
+      "workflow_patch": "workflows/patches/Yeojwacheon.json",
+      "assets": {
+        "back": "backgrounds/Yeojwacheon/source/back.png",
+        "front": "backgrounds/Yeojwacheon/source/front.png",
+        "mask": "backgrounds/Yeojwacheon/source/mask.png",
+        "preview": "backgrounds/Yeojwacheon/preview/preview.jpg"
+      }
+    },
+    {
+      "id": "Ganjeolgot",
+      "folder_name": "Ganjeolgot",
+      "title_ko": "울산 간절곶 풍차",
+      "title_en": "Ulsan Ganjeolgot Windmill",
+      "enabled": true,
+      "folder": "backgrounds/Ganjeolgot",
+      "workflow_patch": "workflows/patches/Ganjeolgot.json",
+      "assets": {
+        "back": "backgrounds/Ganjeolgot/source/back.png",
+        "front": "backgrounds/Ganjeolgot/source/front.png",
+        "mask": "backgrounds/Ganjeolgot/source/mask.png",
+        "preview": "backgrounds/Ganjeolgot/preview/preview.jpg"
+      }
+    }
+  ]
+}

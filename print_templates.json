@@ -1,0 +1,48 @@
+{
+  "default_template_id": "event_4x6_qr",
+  "templates": [
+    {
+      "id": "event_4x6_qr",
+      "name": "4x6 Portrait with QR",
+      "width_px": 1200,
+      "height_px": 1800,
+      "background": "white",
+      "fit": "cover",
+      "margin_px": 0,
+      "copies": 1,
+      "photo_box": {
+        "x": 48,
+        "y": 72,
+        "width": 930,
+        "height": 1680
+      },
+      "overlays": [
+        {
+          "id": "event_logo",
+          "label": "Event logo",
+          "source": "print_assets/event_logo.png",
+          "box": {
+            "x": 996,
+            "y": 1300,
+            "width": 180,
+            "height": 170
+          },
+          "fit": "contain"
+        },
+        {
+          "id": "download_qr",
+          "label": "Download QR",
+          "source": "print_assets/download_qr.png",
+          "box": {
+            "x": 996,
+            "y": 1490,
+            "width": 180,
+            "height": 260
+          },
+          "fit": "contain"
+        }
+      ],
+      "enabled": true
+    }
+  ]
+}

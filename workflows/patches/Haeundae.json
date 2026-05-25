@@ -1,0 +1,12 @@
+{
+  "background_id": "Haeundae",
+  "name": "Busan Haeundae Beach Sand",
+  "nodes": {
+    "dslr_input_image": null,
+    "background_back_image": null,
+    "background_front_image": null,
+    "background_mask_image": null,
+    "positive_prompt": null,
+    "output_prefix": null
+  }
+}

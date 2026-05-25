@@ -1,0 +1,7 @@
+{
+  "active_workflow": "workflows/operator_qwen_template.json",
+  "source_file": "C:/Users/Joshua/Downloads/ITDA_v8_5_2_AUTOMASK_EDGE_FINAL_LINKFIX_1024x1536.json",
+  "source_copy": "workflows/source_ITDA_v8_5_2_AUTOMASK_EDGE_FINAL_LINKFIX_1024x1536.json",
+  "format": "comfyui_ui_workflow",
+  "note": "This is the optimized UI workflow copied into the project. The next integration step is mapping its image input, background, prompt, and output nodes for ComfyUI API execution."
+}

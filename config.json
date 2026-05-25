@@ -1,0 +1,32 @@
+{
+  "host": "127.0.0.1",
+  "port": 8765,
+  "event_prefix": "HZ",
+  "print": {
+    "width_px": 1800,
+    "height_px": 1200,
+    "background": "white"
+  },
+  "comfy": {
+    "enabled": true,
+    "server": "http://127.0.0.1:8188",
+    "input_dir": "D:/ComfyUI_Portable/ComfyUI_windows_portable/ComfyUI/input",
+    "output_dir": "D:/ComfyUI_Portable/ComfyUI_windows_portable/ComfyUI/output",
+    "workflow": "workflows/operator_qwen_template.json",
+    "background_node_id": "1",
+    "person_node_id": "2",
+    "save_node_id": "27",
+    "timeout_seconds": 420,
+    "note": "ComfyUI API integration is enabled for local Qwen/ICLight still generation."
+  },
+  "qr": {
+    "public_base_url": "http://127.0.0.1:8765"
+  },
+  "tokens": {
+    "label": "운영 토큰",
+    "total": 0,
+    "used": 0,
+    "source": "manual",
+    "note": "Codex 대화의 실제 토큰 사용량은 로컬 앱에서 직접 읽을 수 없습니다. 행사 API 크레딧이나 예산을 여기에 입력하면 상단에 표시됩니다."
+  }
+}

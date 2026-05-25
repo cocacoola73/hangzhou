@@ -1,0 +1,11 @@
+{
+  "note": "Replace this placeholder with the optimized ComfyUI API workflow JSON exported from ComfyUI.",
+  "expected_mode": "single_branch_qwen_image_edit",
+  "required_replacements": [
+    "selected DSLR image path",
+    "background back image path",
+    "background front image path if used",
+    "mask image path if used",
+    "output filename prefix"
+  ]
+}

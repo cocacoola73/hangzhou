@@ -1,0 +1,33 @@
+__pycache__/
+*.pyc
+*.sqlite3
+*.db
+
+# Runtime/log artifacts
+logs/
+runtime_state.json
+
+# Generated media and queues
+captures/
+selected/
+composites/
+print_ready/
+thumbnails/
+videos/
+upload_queue/
+failed_jobs/
+exports/
+qr_pages/
+
+# ComfyUI runtime IO and outputs
+comfy_input/
+comfy_output/
+
+# Local workflow test/export files
+codex01_qwen_composite_review.json
+workflows/*.backup*.json
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+*.lnk
